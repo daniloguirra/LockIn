@@ -29,7 +29,7 @@ A extensão ainda não está na Chrome Web Store, então a instalação é feita
 
 1. Baixe o projeto:
    ```bash
-   git clone https://github.com/<daniloguirra>/LockIn.git
+   git clone https://github.com/daniloguirra/LockIn.git
    ```
    ou clique em **Code → Download ZIP** e extraia a pasta.
 2. Abra `chrome://extensions` no Chrome.
