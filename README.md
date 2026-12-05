@@ -17,7 +17,7 @@
 - **Lock In com um clique** — ao ativar, qualquer site fora da lista é redirecionado para uma tela de bloqueio.
 - **Abas já abertas também são travadas** — não adianta deixar aquela aba aberta antes de ativar.
 - **Tela de bloqueio com atalhos** — mostra botões para voltar direto aos sites liberados.
-- **Bateria de foco** ⚡ — enquanto o Lock In está ativo, uma bateria vai carregando:
+- **Bateria de foco** ⚡ — enquanto o Lock In está ativo, uma bateria vai carregando (aparece no popup e na tela de bloqueio):
   - cada célula enche a cada **20 minutos**;
   - 3 células = **1 bateria completa** (1 hora de foco);
   - as baterias completas ficam acumuladas abaixo da principal.

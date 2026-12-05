@@ -7,6 +7,9 @@ const message = document.getElementById("message");
 
 let current = { enabled: false, allowedDomains: [], lockedAt: null };
 
+// Bateria de foco (versão compacta; código em battery.js)
+const battery = FocusBattery.create(document.getElementById("battery-box"));
+
 
 function render(state) {
   current = state;
@@ -33,6 +36,8 @@ function render(state) {
   statusBadge.className = "badge " + (state.enabled ? "on" : "off");
   toggleBtn.textContent = state.enabled ? "🔓 Unlock" : "🔒 Lock In";
   toggleBtn.className = state.enabled ? "danger" : "primary";
+
+  battery.setLockedAt(state.enabled ? state.lockedAt : null);
 }
 
 async function send(msg) {

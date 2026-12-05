@@ -162,3 +162,37 @@ button.add {
   color: #dc2626;
   font-size: 13px;
 }
+
+/* Bateria de foco compacta (abaixo do botão Lock In / Unlock) */
+.battery-compact.battery-box {
+  margin: 6px 0 0;
+  padding: 8px 10px;
+}
+.battery-compact .battery-head {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+.battery-compact .battery {
+  height: 22px;
+  gap: 3px;
+  margin-right: 6px;
+  padding: 3px;
+  border-width: 2px;
+  border-radius: 6px;
+}
+.battery-compact .battery::after {
+  right: -7px;
+  width: 4px;
+  height: 10px;
+}
+.battery-compact .battery-hint {
+  margin-top: 6px;
+  font-size: 11px;
+}
+.battery-compact .full-batteries {
+  gap: 4px;
+  margin-top: 6px;
+}
+.battery-compact .full-count {
+  font-size: 11px;
+}
