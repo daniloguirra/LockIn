@@ -23,6 +23,7 @@ chrome.storage.local.get(["enabled", "allowedDomains"]).then(({ enabled, allowed
     a.className = "button";
     a.href = `https://${domain}`;
     a.textContent = domain;
+    a.title = domain; // mostra o nome inteiro se for cortado
     links.append(a);
   }
 });

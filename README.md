@@ -19,7 +19,6 @@
 - **Tela de bloqueio com atalhos** — mostra botões para voltar direto aos sites liberados.
 - **Bateria de foco** ⚡ — enquanto o Lock In está ativo, uma bateria vai carregando (aparece no popup e na tela de bloqueio):
   - cada célula enche a cada **20 minutos**;
-  - 3 células = **bateria cheia** (1 hora de foco); depois disso ela continua cheia até o Unlock.
 - **Sem servidor, sem conta** — tudo fica salvo localmente no navegador (`chrome.storage.local`).
 
 ## 📦 Instalação

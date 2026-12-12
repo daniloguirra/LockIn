@@ -21,7 +21,7 @@
       color: #1f2937;
     }
     .card {
-      max-width: 440px;
+      max-width: 640px;
       width: 100%;
       background: #fff;
       border-radius: 14px;
@@ -63,7 +63,7 @@
     }
     /* Card separado da bateria de foco */
     section.battery-widget {
-      max-width: 440px;
+      max-width: 640px;
       width: 100%;
       margin: 0;
       padding: 20px 24px;
@@ -72,11 +72,20 @@
       border-radius: 14px;
       box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
     }
+    /* Sites liberados: grade de 3 colunas (esquerda, centro, direita).
+       Novos sites preenchem a próxima linha, começando pela esquerda. */
     #links {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 8px;
-      justify-content: center;
+    }
+    #links a.button {
+      display: block;
+      padding: 10px 12px;
+      text-align: center;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
   </style>
 </head>
