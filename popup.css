@@ -189,10 +189,3 @@ button.add {
   margin-top: 6px;
   font-size: 11px;
 }
-.battery-compact .full-batteries {
-  gap: 4px;
-  margin-top: 6px;
-}
-.battery-compact .full-count {
-  font-size: 11px;
-}

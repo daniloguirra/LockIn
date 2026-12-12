@@ -37,7 +37,7 @@ function render(state) {
   toggleBtn.textContent = state.enabled ? "🔓 Unlock" : "🔒 Lock In";
   toggleBtn.className = state.enabled ? "danger" : "primary";
 
-  battery.setLockedAt(state.enabled ? state.lockedAt : null);
+  battery.update(state.enabled ? state.lockedAt : null);
 }
 
 async function send(msg) {

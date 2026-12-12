@@ -3,7 +3,7 @@ const battery = FocusBattery.create(document.getElementById("battery-box"));
 
 function updateBattery() {
   chrome.storage.local.get(["enabled", "lockedAt"]).then(({ enabled, lockedAt }) => {
-    battery.setLockedAt(enabled ? lockedAt : null);
+    battery.update(enabled ? lockedAt : null);
   });
 }
 updateBattery();

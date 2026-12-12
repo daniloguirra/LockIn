@@ -31,7 +31,9 @@ function isAllowed(urlString, domains) {
 
 // Lê o estado salvo (e converte o formato antigo de 1 site só, se existir)
 async function getState() {
-  const data = await chrome.storage.local.get(["enabled", "allowedDomains", "allowedDomain", "lockedAt"]);
+  const data = await chrome.storage.local.get([
+    "enabled", "allowedDomains", "allowedDomain", "lockedAt"
+  ]);
   let allowedDomains = Array.isArray(data.allowedDomains) ? data.allowedDomains : [];
   if (!allowedDomains.length && data.allowedDomain) {
     allowedDomains = [data.allowedDomain];
